@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -28,7 +30,7 @@ Spotify
 TryHackMe
 Velomania
 Vero
-Wordnik
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -38,4 +40,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
