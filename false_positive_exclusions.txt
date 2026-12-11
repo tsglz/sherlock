@@ -2,23 +2,22 @@ Airliners
 AniWorld
 Apple Developer
 Apple Discussions
-Blogger
+Archive.org
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
-Itch.io
 Linktree
+Memrise
 Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -29,6 +28,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -42,4 +42,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
