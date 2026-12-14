@@ -4,12 +4,12 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-Flipboard
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -19,12 +19,12 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
@@ -44,5 +44,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
 xHamster
