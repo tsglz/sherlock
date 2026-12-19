@@ -14,7 +14,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
+Kongregate
 Linktree
 Memrise
 ObservableHQ
@@ -29,6 +29,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
