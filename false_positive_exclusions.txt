@@ -8,7 +8,6 @@ Chatujme.cz
 Codolio
 Discord.bio
 GaiaOnline
-GeeksforGeeks
 Hashnode
 Houzz
 Hubski
@@ -31,9 +30,9 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
