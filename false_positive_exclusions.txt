@@ -3,8 +3,10 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
@@ -16,6 +18,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -28,10 +31,10 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,5 +44,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
